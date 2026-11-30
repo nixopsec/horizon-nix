@@ -15,7 +15,7 @@ Add this flake as an input to your `flake.nix`:
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     horizon = {
-      url = "github:forge-sa/horizon-nix";
+      url = "github:nixopsec/horizon-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

@@ -78,7 +78,7 @@ Once it is installed, start **Horizon** from your app menu or run `horizon-launc
 
 ## NixOS only fhs-free version exists
 
-Since not all of the NixOS users like fhs there is [fhs-free version](https://github.com/forge-sa/horizon-nixos) that works ONLY on NixOS
+Since not all of the NixOS users like fhs there is [fhs-free version](https://github.com/nixopsec/Horizon-NixOS) that works ONLY on NixOS
 
 ## Notes
 
